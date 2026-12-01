@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+02_checkpoints_originales/
+*.pt
+*.pth
+*.npz
+*.mat
+cache_p0/

@@ -23,7 +23,8 @@ ECoG_PixelShuffle_P0/
 │   └── test_pixelshuffle_p0.py
 ├── 01_resultados/
 ├── 02_checkpoints_originales/
-├── run_pixelshuffle_p0.ipynb
+├── notebooks/
+│   └── run_pixelshuffle_p0.ipynb
 ├── LICENSE
 ├── .gitignore
 └── README.md
@@ -35,7 +36,7 @@ ECoG_PixelShuffle_P0/
   cd ECoG_PixelShuffle_P0
   python -m pytest -v
   ```
-* **Notebook Colab A100:** abre `run_pixelshuffle_p0.ipynb` (Bloques `0` a `4` por sujeto con caché rápida en `/content/cache_p0/`, precisión mixta **BF16 + TF32** y guardado directo en Drive).
+* **Notebook Colab A100:** abre `notebooks/run_pixelshuffle_p0.ipynb` (Bloques `0` a `4` por sujeto con caché rápida en `/content/cache_p0/`, precisión mixta **BF16 + TF32** y guardado directo en Drive).
 
 ## Citas
 ```bibtex

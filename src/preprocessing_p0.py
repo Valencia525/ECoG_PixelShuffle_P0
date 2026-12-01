@@ -563,4 +563,5 @@ def get_or_compute_p0_fold(
     dev = load_dev_subject(comp_dir, subject)
     fold_data = compute_p0_fold(dev["ecog"], dev["dg"], subject, fold_name, bank=bank, device=device)
     save_p0_cache_fast(fold_data, base)
+    print(f"[P0 + CMR] {subject} {fold_label} calculado y guardado en {npz_path}", flush=True)
     return fold_data
